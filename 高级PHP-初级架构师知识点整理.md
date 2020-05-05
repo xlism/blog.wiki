@@ -377,14 +377,14 @@ WHERE `id` = 12 AND `gender`  IN ('male', 'unknow’);
 ### Redis
 
 **推荐阅读**
-[[吃透了这些Redis知识点，阿里P8都问不倒你！（干货）](https://www.toutiao.com/i6681583952743891460/)]
-[[Redis深入浅出——字符串和SDS](https://blog.csdn.net/qq193423571/article/details/81637075)]
-[[Redis深入理解之简单动态字符串（SDS）](https://blog.csdn.net/TCJGGSDDU/article/details/81275462)]
-[[Redis hash实现详解](https://www.jianshu.com/p/7f53f5e683cf)]
-[[查漏补缺，Redis为什么会这么快，看完这七点你就知道了](https://www.cnblogs.com/kx33389/p/11298169.html)]
-[[Redis设计与实现3 哈希对象（ ziplist /hashtable）](https://www.jianshu.com/p/2095df8ae4a8)]
-[[什么是跳表？Redis为什么使用跳表来实现有序集合？](https://blog.csdn.net/ChaunceyChen/article/details/89370236)]
-[[Redis 源码日志](https://app.yinxiang.com/shard/s3/nl/317377/a52d05dd-7bb7-4dad-af76-82e88d3eb7ca/)]
+* [[吃透了这些Redis知识点，阿里P8都问不倒你！（干货）](https://www.toutiao.com/i6681583952743891460/)]
+* [[Redis深入浅出——字符串和SDS](https://blog.csdn.net/qq193423571/article/details/81637075)]
+* [[Redis深入理解之简单动态字符串（SDS）](https://blog.csdn.net/TCJGGSDDU/article/details/81275462)]
+* [[Redis hash实现详解](https://www.jianshu.com/p/7f53f5e683cf)]
+* [[查漏补缺，Redis为什么会这么快，看完这七点你就知道了](https://www.cnblogs.com/kx33389/p/11298169.html)]
+* [[Redis设计与实现3 哈希对象（ ziplist /hashtable）](https://www.jianshu.com/p/2095df8ae4a8)]
+* [[什么是跳表？Redis为什么使用跳表来实现有序集合？](https://blog.csdn.net/ChaunceyChen/article/details/89370236)]
+* [[Redis 源码日志](https://app.yinxiang.com/shard/s3/nl/317377/a52d05dd-7bb7-4dad-af76-82e88d3eb7ca/)]
 
 **名词解释**
 `RDB：Redis DB hdfs: fsimage`
@@ -439,7 +439,8 @@ WHERE `id` = 12 AND `gender`  IN ('male', 'unknow’);
 >  skiplist比树占用更少的内存
 >  skiplist更容易实现
 >  ziplist、dict
->  推荐阅读 [[Redis 为什么用跳表而不用平衡树？](https://juejin.im/post/57fa935b0e3dd90057c50fbc)]
+>  推荐阅读 
+* [[Redis 为什么用跳表而不用平衡树？](https://juejin.im/post/57fa935b0e3dd90057c50fbc)]
 
 * 为什么 redis 用跳表？
 >  因为redis中的zset数据结构需要支持按区间查找所有元素，在跳表中，只要定位到两个区间端点在最底层级的位置，然后按顺序遍历元素就可以了，非常高效。而红黑树只能定位到端点后，再从首位置开始每次都要查找后继节点，相对来说比较耗时。此外，跳表实现起来很容易且易读，红黑树实现起来相对困难
@@ -497,7 +498,7 @@ WHERE `id` = 12 AND `gender`  IN ('male', 'unknow’);
 >  edis会基于server.maxmemory_samples配置选取固定数目的key，然后比较它们的lru访问时间，然后淘汰最近最久没有访问的key，maxmemory_samples的值越大，Redis的近似LRU算法就越接近于严格LRU算法，但是相应消耗也变高，对性能有一定影响，样本值默认为5。
 
 >  **推荐阅读** 
->  [[LRU原理和Redis实现——一个今日头条的面试题](https://zhuanlan.zhihu.com/p/34133067)]
+>  * [[LRU原理和Redis实现——一个今日头条的面试题](https://zhuanlan.zhihu.com/p/34133067)]
 
 * lua 脚本的作用是什么？
 >  原子性操作
@@ -506,7 +507,7 @@ WHERE `id` = 12 AND `gender`  IN ('male', 'unknow’);
 >  代码复用
     
 >  **推荐阅读**
->  [[如何优雅地在Redis中使用Lua](https://cloud.tencent.com/developer/article/1420672)]
+>  * [[如何优雅地在Redis中使用Lua](https://cloud.tencent.com/developer/article/1420672)]
 
 * 缓存击穿 / 穿透 / 雪崩的处理策略
 > **缓存击穿**
